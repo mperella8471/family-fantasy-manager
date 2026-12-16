@@ -25,3 +25,20 @@ In development. Pending Yahoo Fantasy Sports API approval.
 
 Private, single-user application. No commercial use,
 monetization, or public distribution.
+
+## Development Status
+
+This project is currently in the planning and development
+phase. Yahoo Fantasy Sports API access is being requested
+to enable integration and testing with authorized league data.
+
+### Development Roadmap
+
+- [x] Define project requirements
+- [x] Identify required Yahoo Fantasy Sports data
+- [ ] Obtain Yahoo Fantasy Sports API approval
+- [ ] Implement OAuth authentication
+- [ ] Develop multi-league roster aggregation
+- [ ] Build cross-league player search
+- [ ] Develop personal research dashboard
+- [ ] Test with authorized user
